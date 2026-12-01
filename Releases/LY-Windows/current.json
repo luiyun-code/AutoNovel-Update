@@ -2,18 +2,8 @@
   "schema": 1,
   "product": "LiuYun",
   "platform": "windows-x86_64",
-  "generation": "WIN-B",
-  "base_version": "0.8.5",
-  "latest_version": "0.8.6",
-  "patches": [
-    {
-      "id": "v0.8.5-to-v0.8.6",
-      "from": "0.8.5",
-      "to": "0.8.6",
-      "file": "patches/v0.8.5-to-v0.8.6.zip",
-      "sha256": "ad84f88681b627e27c2460b4ae1acfd3bbbb3378a1374bbb67f213d98da4869b",
-      "bytes": 35956166,
-      "notes": "BC：畫背景區域時不再開啟右側 Area Table；PgUp/PgDown 換到佇列下一個檔案時沿用同一張圖、同一圖層與已畫好的背景區域。"
-    }
-  ]
+  "generation": "WIN-C",
+  "base_version": "0.9.0",
+  "latest_version": "0.9.0",
+  "patches": []
 }
