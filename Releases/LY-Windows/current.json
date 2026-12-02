@@ -4,6 +4,16 @@
   "platform": "windows-x86_64",
   "generation": "WIN-C",
   "base_version": "0.9.0",
-  "latest_version": "0.9.0",
-  "patches": []
+  "latest_version": "0.9.1",
+  "patches": [
+    {
+      "id": "v0.9.0-to-v0.9.1",
+      "from": "0.9.0",
+      "to": "0.9.1",
+      "file": "patches/v0.9.0-to-v0.9.1.zip",
+      "sha256": "a30be8898f760e706eb9cc0689f7bc4f4585201191e1c9bb74d5c1b7b5d02312",
+      "bytes": 2317532,
+      "notes": "BC：面積新增兩種模式（新增區域／調整邊界，中鍵拖曳平移）；手動樣條可用快捷鍵與匯出佇列批次處理"
+    }
+  ]
 }
