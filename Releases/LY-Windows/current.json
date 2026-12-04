@@ -4,7 +4,7 @@
   "platform": "windows-x86_64",
   "generation": "WIN-C",
   "base_version": "0.9.0",
-  "latest_version": "0.9.1",
+  "latest_version": "0.9.2",
   "patches": [
     {
       "id": "v0.9.0-to-v0.9.1",
@@ -14,6 +14,15 @@
       "sha256": "a30be8898f760e706eb9cc0689f7bc4f4585201191e1c9bb74d5c1b7b5d02312",
       "bytes": 2317532,
       "notes": "BC：面積新增兩種模式（新增區域／調整邊界，中鍵拖曳平移）；手動樣條可用快捷鍵與匯出佇列批次處理"
+    },
+    {
+      "id": "v0.9.1-to-v0.9.2",
+      "from": "0.9.1",
+      "to": "0.9.2",
+      "file": "patches/v0.9.1-to-v0.9.2.zip",
+      "sha256": "b7bc60347c0311c64dbc8cf2835bba59b31f6ec878500b637bb1991a4d57fddb",
+      "bytes": 2011676,
+      "notes": "BC 手動錨點：拖曳判定範圍加大；右鍵點錨點刪除該錨點、右鍵點空白處刪除最後放置的錨點；新增「錨點建立在數據線上」選項。全部圖示改用 Lucide 線條風，選單、側邊欄與面板按鈕都有圖示。"
     }
   ]
 }
